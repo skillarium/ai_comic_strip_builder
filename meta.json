@@ -1,0 +1,17 @@
+{
+  "num": 43,
+  "title": "AI-Powered Comic Strip Builder",
+  "concept": "Consistent story generation",
+  "summary": "Build a 3-panel comic outline from a short story idea.",
+  "kind": "comic",
+  "labels": [
+    "comic"
+  ],
+  "demo_map": {
+    "comic": "comic ready"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
